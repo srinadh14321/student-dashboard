@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Responsive Student Dashboard</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="dashboard">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar" aria-label="Main navigation">
+      <div class="brand">
+        <h1>MySchool</h1>
+      </div>
+      <nav class="nav">
+        <a href="#" class="nav-item active">Dashboard</a>
+        <a href="#" class="nav-item">Courses</a>
+        <a href="#" class="nav-item">Grades</a>
+        <a href="#" class="nav-item">Messages</a>
+        <a href="#" class="nav-item">Settings</a>
+      </nav>
+      <button class="logout">Log out</button>
+    </aside>
+
+    <!-- Main content area -->
+    <div class="main">
+      <!-- Topbar -->
+      <header class="topbar">
+        <button id="menuBtn" class="menu-btn" aria-label="Toggle menu">☰</button>
+        <div class="search">
+          <input type="search" placeholder="Search courses, notifications..." aria-label="Search">
+        </div>
+        <div class="profile">
+          <img src="https://via.placeholder.com/40" alt="Profile avatar" class="avatar">
+          <span class="name">Student Name</span>
+        </div>
+      </header>
+
+      <!-- Content -->
+      <main class="content">
+        <!-- Quick stats cards -->
+        <section class="stats">
+          <article class="card stat">
+            <h3>Courses</h3>
+            <p class="big">8</p>
+            <small>Active</small>
+          </article>
+          <article class="card stat">
+            <h3>Average</h3>
+            <p class="big">86%</p>
+            <small>Across subjects</small>
+          </article>
+          <article class="card stat">
+            <h3>Notifications</h3>
+            <p class="big">3</p>
+            <small>Unread</small>
+          </article>
+        </section>
+
+        <section class="grid">
+          <!-- Notifications -->
+          <div class="card notifications">
+            <h2>Notifications</h2>
+            <ul>
+              <li><strong>Assignment due:</strong> Math HW - due tomorrow</li>
+              <li><strong>New grade:</strong> English - 92%</li>
+              <li><strong>Event:</strong> Career fair next week</li>
+            </ul>
+          </div>
+
+          <!-- Recent activities -->
+          <div class="card recent">
+            <h2>Recent Activities</h2>
+            <ol>
+              <li>Submitted: Biology lab report</li>
+              <li>Viewed lecture: History - Chapter 4</li>
+              <li>Commented in forum: Chemistry Q&A</li>
+            </ol>
+          </div>
+        </section>
+
+        <!-- Footer / small cards -->
+        <section class="more-cards">
+          <div class="card small">
+            <h4>Upcoming</h4>
+            <p>2 quizzes next week</p>
+          </div>
+          <div class="card small">
+            <h4>Messages</h4>
+            <p>1 unread from Prof. Patel</p>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
